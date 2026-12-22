@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Merkle Proof Lab · Block 1207</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="sha256.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">PLOT 27 LEDGER · BLOCK 1207 · PRACTICE DATA</p>
+      <h1>Merkle Proof Lab</h1>
+      <p>Eight payments, one Merkle root. Build the root, change one payment, then prove one payment is in the block.</p>
+    </header>
+
+    <div class="choices" role="group" aria-label="Choose an assignment task">
+      <button type="button" data-task="1" aria-pressed="true">1 · Build the root</button>
+      <button type="button" data-task="2" aria-pressed="false">2 · Change one payment</button>
+      <button type="button" data-task="3" aria-pressed="false">3 · Prove one payment</button>
+    </div>
+
+    <section class="panel" aria-labelledby="task-title">
+      <h2 id="task-title">Task 1: Build the root</h2>
+      <p id="task-help"></p>
+      <div class="layout">
+        <div>
+          <p class="label">Payments in Block 1207</p>
+          <ol id="txs" class="txs"></ol>
+          <div class="actions"><button id="reset" type="button">↺ Reset block</button><button id="prove" type="button" class="primary" hidden>Show proof</button></div>
+        </div>
+        <div>
+          <p class="label">Merkle tree (first 8 hex digits of each hash)</p>
+          <div id="tree" class="tree" aria-live="polite"></div>
+          <div class="root"><span class="label">Merkle root</span><code id="root"></code></div>
+          <div class="root ref"><span class="label">Trusted root in block header</span><code id="trusted"></code></div>
+          <p id="summary" class="summary" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proof" class="panel" hidden aria-labelledby="proof-title">
+      <h2 id="proof-title">Merkle proof</h2>
+      <ol id="steps" class="steps"></ol>
+      <p id="verdict" class="verdict"></p>
+    </section>
+
+    <section id="note-box" class="panel" hidden>
+      <h2 id="note-title">Your answer</h2>
+      <label id="note-q" for="note"></label>
+      <textarea id="note" rows="5" maxlength="900" spellcheck="true" placeholder="Write 60 to 120 words in your own words. It stays in this tab."></textarea>
+      <p class="hint"><span id="count">0</span> words</p>
+    </section>
+    <noscript><p>Turn on JavaScript to calculate hashes. Nothing is sent to a server.</p></noscript>
+  </main>
+</body>
+</html>
