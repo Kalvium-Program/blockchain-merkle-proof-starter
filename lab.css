@@ -1,6 +1,6 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-:root { color-scheme: light; --ink: #152c46; --muted: #405a70; --line: #c9d8e6; --blue: #dbeafe; --gold: #fff2cb; --amber: #805017; --green: #1f6f43; --red: #9a3424; --pink: #fbe0dc; }
+:root { color-scheme: light; --ink: #152c46; --muted: #405a70; --line: #c9d8e6; --blue: #f3effa; --gold: #fff2cb; --amber: #805017; --green: #1f6f43; --red: #9a3424; --pink: #fbe0dc; }
 body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.5 system-ui, sans-serif; }
 main { width: min(100% - 2rem, 72rem); margin: 20px auto 32px; }
 header { padding: 14px 20px; background: var(--blue); border-radius: 14px; }
@@ -22,7 +22,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px
 .txs label.pick { display: flex; align-items: center; gap: 4px; font-size: .8rem; white-space: nowrap; }
 .tree { display: grid; gap: 8px; }
 .level { display: grid; gap: 5px; }
-.node { text-align: center; font: 12.5px/1.3 ui-monospace, Menlo, Consolas, monospace; padding: 5px 2px; border: 1.5px solid var(--line); border-radius: 6px; background: var(--blue); overflow: hidden; }
+.node { text-align: center; font: 12.5px/1.3 ui-monospace, Menlo, Consolas, monospace; padding: 5px 2px; border: 1.5px solid #6b7280; border-radius: 6px; background: #fff; overflow: hidden; }
 .node small { display: block; font: 600 10px/1.2 system-ui; color: var(--muted); }
 .node.changed { background: var(--pink); border-color: var(--red); color: var(--red); }
 .node.path { background: var(--gold); border-color: var(--amber); }

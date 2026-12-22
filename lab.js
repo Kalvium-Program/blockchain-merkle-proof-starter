@@ -44,7 +44,7 @@
     const total = levels.reduce((n, lv) => n + lv.length, 0);
     const path = showProof ? pathSet(pick, levels) : new Set();
     const sibs = showProof ? sibSet(pick, levels) : new Set();
-    const names = (l, i) => l === 0 ? `T${i + 1} leaf` : l === levels.length - 1 ? 'root' : `pair ${i + 1}`;
+    const names = (l, i) => l === 0 ? `T${i + 1} leaf` : l === levels.length - 1 ? 'root' : l === levels.length - 2 ? ['left half', 'right half'][i] : `pair ${i + 1}`;
     $('tree').innerHTML = levels.slice().reverse().map((lv, r) => {
       const l = levels.length - 1 - r;
       return `<div class="level" style="grid-template-columns:repeat(${lv.length},minmax(0,1fr))">${lv.map((h, i) => {
