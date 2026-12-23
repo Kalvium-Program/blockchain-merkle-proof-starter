@@ -2735,8 +2735,8 @@
       "seed": 76,
       "version": 1,
       "versionNonce": 76,
-      "text": "Odd count: last\nhash repeats",
-      "originalText": "Odd count: last\nhash repeats",
+      "text": "Bitcoin: odd count\nrepeats last hash",
+      "originalText": "Bitcoin: odd count\nrepeats last hash",
       "fontSize": 17,
       "fontFamily": 1,
       "textAlign": "center",
@@ -2745,7 +2745,7 @@
       "lineHeight": 1.25,
       "baseline": 17,
       "autoResize": true,
-      "rawText": "Odd count: last\nhash repeats"
+      "rawText": "Bitcoin: odd count\nrepeats last hash"
     }
   ],
   "appState": {
